@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Social links profile</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    body {
+      height: 95vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      background-color: #141414;
+    }
+
+    .main-box {
+      margin-top: 50px;
+      max-width: 500px;
+      width: 100%;
+      height: 850px;
+      border-radius: 15px;
+      background-color: #1f1f1f;
+    }
+
+    .for-img img {
+      margin-top: 50px;
+      border-radius: 50%;
+    }
+
+    .user-about h2 {
+      font-size: 25px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .user-about p {
+      font-size: 15px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      font-weight: 600;
+    }
+
+    .skills {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .skills h2 {
+      font-size: 20px;
+      margin-top: 50px;
+    }
+
+    .skills .boxes {
+      display: flex;
+      flex-direction: column;
+      max-width: 450px;
+      width: 100%;
+      height: 500px;
+      gap: 10px
+    }
+
+    .box {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 430px;
+      height: 70px;
+      border-radius: 15px;
+      margin-left: 10px;
+      background-color: #333333;
+      transition: 0.3s;
+    }
+
+    .box h2 {
+      margin-bottom: 50px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      font-weight: 600;
+      color: #f0f0f0;
+    }
+
+    .box:hover {
+      background-color: #cfe675;
+    }
+
+    .box:hover h2 {
+      color: black;
+    }
+    .attribution {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 870px;
+      font-size: 16px;
+      font-weight: 600;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="main-box">
+    <div class="about">
+      <div class="for-img">
+        <img src="./assets/images/avatar-jessica.jpeg" alt="">
+      </div>
+      <div class="user-about">
+        <h2>Jessica Randall</h2>
+        <p style="color: #cfe675;">London, United Kingdom</p>
+      </div>
+    </div>
+    <div class="skills">
+      <h2 style="color: #cccccc;"> "Front-end developer and avid reader." </h2>
+      <div class="boxes">
+        <div class="box">
+          <h2>Github</h2>
+        </div>
+        <div class="box">
+          <h2>Fronted Mentor</h2>
+        </div>
+        <div class="box">
+          <h2>Linked In</h2>
+        </div>
+        <div class="box">
+          <h2>Twitter</h2>
+        </div>
+        <div class="box">
+          <h2>Instagram</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="#">Ozodbek-Cloud</a>.
+  </div> -->
+</body>
+
+</html>
